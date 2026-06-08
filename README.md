@@ -74,14 +74,6 @@ Creating business-focused web and mobile applications.
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AliJaan-1&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AliJaan-1&layout=compact)
-
----
-
 ## 🤝 Connect With Me
 
 - LinkedIn: Your LinkedIn Profile
